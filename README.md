@@ -2,6 +2,26 @@
 
 ## Proposed by Montpellier Ressources Imagerie, 2026
 
+### Content
+
+<div align='center'>
+<img width="180" alt="image" src="https://github.com/user-attachments/assets/052e9237-5a1f-4dc0-9a7a-266257d9c7a3" />
+</div>
+
+Please find the workshop [here](https://montpellierressourcesimagerie.github.io/ml-dl-bcm-workshop/).
+
+ - Introduction Machine Learning and Image Analysis
+ - Unsupervised Machine Learning with K-Means-Clustering
+ - Pixel classification with Random Forest
+ - Object classification
+ - Introduction Python
+ - Metrics and confusion matrix
+ - Introduction Deep Learning
+ - Convolutional Neural Networks, Autoencoder and UNet
+ - Cellpose
+ - Segment Anything Model (SAM)
+ - User Projects
+
 ### Architecture
 
 - Create your notebooks in the `lectures` or `exercises` folder. The content of these folders is automatically converted to HTML.
